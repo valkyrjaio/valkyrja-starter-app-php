@@ -103,9 +103,9 @@ jobs:
         run: composer sindri-phpunit
 
   # Dedicated end-to-end job for the RoadRunner runtime. It downloads the real
-  # RoadRunner server binary (via spiral/roadrunner-cli) and runs the app under
+  # RoadRunner server binary (the release tarball) and runs the app under
   # `rr serve`, which the shared PHPUnit workflow cannot do (no hook to fetch a
-  # server binary). RoadRunnerEntryTest self-skips if the binary is missing.
+  # server binary). RoadRunnerEntryTest self-skips unless RR_BINARY is set.
 
   roadrunner-e2e:
     name: RoadRunner E2E
@@ -142,9 +142,16 @@ jobs:
           composer-options: --prefer-dist --no-progress
           custom-cache-suffix: $(date -u "+%Y-%m")
 
+      # Download the tarball by name. `rr get-binary` takes the first asset that matches
+      # the platform, and a RoadRunner release also publishes a .rpm package that it cannot open.
       - name: Download the RoadRunner server binary
         if: steps.changes.outputs.files == 'true'
-        run: ./vendor/bin/rr get-binary
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo roadrunner-server/roadrunner --pattern 'roadrunner-*-linux-amd64.tar.gz' --output "$RUNNER_TEMP/rr.tar.gz"
+          tar -xzf "$RUNNER_TEMP/rr.tar.gz" -C "$RUNNER_TEMP" --strip-components=1
+          mv "$RUNNER_TEMP/rr" rr
 
       - name: Install PHPUnit Composer dependencies
         if: steps.changes.outputs.files == 'true'
