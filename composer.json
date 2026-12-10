@@ -10,15 +10,15 @@
   "license"           : "MIT",
   "require"           : {
     "php"               : ">=8.4.27",
-    "monolog/monolog"   : "^3.12.1",
-    "valkyrja/valkyrja" : "^26.24.0"
+    "monolog/monolog"   : "^3.13.0",
+    "valkyrja/valkyrja" : "^26.24.3"
   },
   "require-dev"       : {
-    "filp/whoops": "^2.18.7",
-    "predis/predis": "^3.7.0",
+    "filp/whoops": "^2.19.4",
+    "predis/predis": "^3.8.0",
     "spiral/roadrunner-cli": "^2.7.2",
     "spiral/roadrunner-http": "^4.2.1",
-    "valkyrja/sindri": "^26.10.0"
+    "valkyrja/sindri": "^26.10.23"
   },
   "config"            : {
     "optimize-autoloader" : true,

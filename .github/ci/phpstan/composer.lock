@@ -4,16 +4,16 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "547c69c78c00dbd716a8a339e957e0de",
+    "content-hash": "b2e3b8f8902f690d822595394b1e71b4",
     "packages": [],
     "packages-dev": [
         {
             "name": "phpstan/phpstan",
-            "version": "2.3.1",
+            "version": "2.4.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/6155239b488e95d26d1ebd95c6b4bb294d7f09db",
-                "reference": "6155239b488e95d26d1ebd95c6b4bb294d7f09db",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
                 "shasum": ""
             },
             "require": {
@@ -69,25 +69,26 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-08T21:09:11+00:00"
+            "time": "2026-12-04T09:27:29+00:00",
+            "published-time": "2026-12-04T09:28:08+00:00"
         },
         {
             "name": "valkyrja/ci-phpstan",
-            "version": "v26.3.76",
+            "version": "v26.3.102",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phpstan-php.git",
-                "reference": "f6adebecdcffe27c53361b1d36770b34a65dbba0"
+                "reference": "fe460183552451fa777cbda886297e557d6cc857"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phpstan-php/zipball/f6adebecdcffe27c53361b1d36770b34a65dbba0",
-                "reference": "f6adebecdcffe27c53361b1d36770b34a65dbba0",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phpstan-php/zipball/fe460183552451fa777cbda886297e557d6cc857",
+                "reference": "fe460183552451fa777cbda886297e557d6cc857",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.27",
-                "phpstan/phpstan": "^2.3.1"
+                "phpstan/phpstan": "^2.4.0"
             },
             "type": "project",
             "autoload": {
@@ -114,9 +115,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phpstan-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phpstan-php/tree/v26.3.76"
+                "source": "https://github.com/valkyrjaio/ci-phpstan-php/tree/v26.3.102"
             },
-            "time": "2026-10-23T15:39:21+00:00"
+            "time": "2026-12-10T01:18:20+00:00",
+            "published-time": "2026-12-10T01:18:30+00:00"
         }
     ],
     "aliases": [],
@@ -128,5 +130,5 @@
         "php": ">=8.4.27"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
