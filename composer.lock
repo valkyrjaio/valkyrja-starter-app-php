@@ -381,16 +381,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.24.6",
+            "version": "v26.24.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8"
+                "reference": "eca0186184336af300322f9ca1c1da225fccf785"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/d701ff6366c44a98ea637753094609ed52c4c6b8",
-                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/eca0186184336af300322f9ca1c1da225fccf785",
+                "reference": "eca0186184336af300322f9ca1c1da225fccf785",
                 "shasum": ""
             },
             "require": {
@@ -486,10 +486,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.24.6"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.24.7"
             },
-            "time": "2026-12-14T03:45:50+00:00",
-            "published-time": "2026-12-14T03:45:59+00:00"
+            "time": "2026-12-15T10:02:18+00:00",
+            "published-time": "2026-12-15T10:02:30+00:00"
         }
     ],
     "packages-dev": [
@@ -3019,22 +3019,22 @@
         },
         {
             "name": "valkyrja/sindri",
-            "version": "v26.10.27",
+            "version": "v26.10.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/sindri-php.git",
-                "reference": "95250aedd7a048b9fb7367629dcaaa7447054d01"
+                "reference": "491ae00dcb901852c495bebc6e68ef16ea56b01a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/95250aedd7a048b9fb7367629dcaaa7447054d01",
-                "reference": "95250aedd7a048b9fb7367629dcaaa7447054d01",
+                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/491ae00dcb901852c495bebc6e68ef16ea56b01a",
+                "reference": "491ae00dcb901852c495bebc6e68ef16ea56b01a",
                 "shasum": ""
             },
             "require": {
                 "nikic/php-parser": "^5.10.0",
                 "php": ">=8.4.27",
-                "valkyrja/valkyrja": "^26.24.6"
+                "valkyrja/valkyrja": "^26.24.7"
             },
             "bin": [
                 "bin/sindri"
@@ -3064,10 +3064,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/sindri-php/issues",
-                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.27"
+                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.28"
             },
-            "time": "2026-12-14T04:13:25+00:00",
-            "published-time": "2026-12-14T04:15:27+00:00"
+            "time": "2026-12-15T10:40:18+00:00",
+            "published-time": "2026-12-15T10:42:19+00:00"
         }
     ],
     "aliases": [],
