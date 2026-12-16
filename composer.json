@@ -18,7 +18,7 @@
     "predis/predis": "^3.8.1",
     "spiral/roadrunner-cli": "^2.7.2",
     "spiral/roadrunner-http": "^4.2.3",
-    "valkyrja/sindri": "^26.10.28"
+    "valkyrja/sindri": "^26.10.29"
   },
   "config"            : {
     "optimize-autoloader" : true,
