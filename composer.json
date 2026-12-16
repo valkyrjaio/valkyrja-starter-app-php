@@ -10,7 +10,7 @@
   "license"           : "MIT",
   "require"           : {
     "php"               : ">=8.4.27",
-    "monolog/monolog"   : "^3.13.0",
+    "monolog/monolog"   : "^3.14.0",
     "valkyrja/valkyrja" : "^26.24.7"
   },
   "require-dev"       : {
