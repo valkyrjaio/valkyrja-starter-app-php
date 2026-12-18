@@ -223,8 +223,9 @@ ready-made Docker configurations.
 Documentation
 -------------
 
-Full Valkyrja documentation lives in the [framework repository][docs url] and
-is baked into the source tree so you can browse it offline.
+Full Valkyrja documentation lives in the [framework repository][docs url] and is
+baked into the source tree so you can browse it offline. Read the Valkyrja
+documentation online at [docs.valkyrja.io][docs site url].
 
 For starter-specific questions, open an issue on this repository. For
 framework questions, open an issue on the
@@ -251,6 +252,7 @@ under the [MIT license][MIT license url]. See [`LICENSE.md`](./LICENSE.md).
 [frankenphp url]: https://github.com/valkyrjaio/valkyrja-frankenphp-php
 [roadrunner url]: https://github.com/valkyrjaio/valkyrja-roadrunner-php
 [docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/README.md
+[docs site url]: https://docs.valkyrja.io
 [http docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Http/README.md
 [cli docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Cli/README.md
 [container docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Container/README.md
