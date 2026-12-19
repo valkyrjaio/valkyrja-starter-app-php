@@ -11,14 +11,14 @@
   "require"           : {
     "php"               : ">=8.4.27",
     "monolog/monolog"   : "^3.14.0",
-    "valkyrja/valkyrja" : "^26.24.8"
+    "valkyrja/valkyrja" : "^26.25.0"
   },
   "require-dev"       : {
     "filp/whoops": "^2.19.5",
-    "predis/predis": "^3.8.1",
+    "predis/predis": "^3.8.2",
     "spiral/roadrunner-cli": "^2.7.2",
     "spiral/roadrunner-http": "^4.2.3",
-    "valkyrja/sindri": "^26.10.30"
+    "valkyrja/sindri": "^26.10.31"
   },
   "config"            : {
     "optimize-autoloader" : true,
