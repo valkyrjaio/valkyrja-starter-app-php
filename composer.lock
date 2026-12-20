@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "09bf5f172d81c43b63eee8b0df348892",
+    "content-hash": "8308f43f458e4f76a23c403dd31ed975",
     "packages": [
         {
             "name": "monolog/monolog",
@@ -381,16 +381,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.25.0",
+            "version": "v26.25.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0"
+                "reference": "3dce74417238a36ea507d1433ee860f28bccb898"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/eae64ae74edfff86a43d4b96199c8db273da85d0",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/3dce74417238a36ea507d1433ee860f28bccb898",
+                "reference": "3dce74417238a36ea507d1433ee860f28bccb898",
                 "shasum": ""
             },
             "require": {
@@ -414,7 +414,7 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.1",
+                "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.31.1",
                 "vonage/client-core": "<4.15.0"
@@ -432,7 +432,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.1",
+                "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.31.1",
                 "vonage/client-core": "^4.15.0"
@@ -456,7 +456,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.1).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.31.1).",
@@ -486,10 +486,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.0"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.1"
             },
-            "time": "2026-12-18T17:54:01+00:00",
-            "published-time": "2026-12-18T17:54:10+00:00"
+            "time": "2026-12-19T16:59:41+00:00",
+            "published-time": "2026-12-19T16:59:50+00:00"
         }
     ],
     "packages-dev": [
@@ -3027,22 +3027,22 @@
         },
         {
             "name": "valkyrja/sindri",
-            "version": "v26.10.31",
+            "version": "v26.10.32",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/sindri-php.git",
-                "reference": "27af11606860f3c57ff7ecc51cb0aba71500335a"
+                "reference": "1cf6d6523e906a8192526b28945bd6d58d595f04"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/27af11606860f3c57ff7ecc51cb0aba71500335a",
-                "reference": "27af11606860f3c57ff7ecc51cb0aba71500335a",
+                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/1cf6d6523e906a8192526b28945bd6d58d595f04",
+                "reference": "1cf6d6523e906a8192526b28945bd6d58d595f04",
                 "shasum": ""
             },
             "require": {
                 "nikic/php-parser": "^5.10.0",
                 "php": ">=8.4.27",
-                "valkyrja/valkyrja": "^26.25.0"
+                "valkyrja/valkyrja": "^26.25.1"
             },
             "bin": [
                 "bin/sindri"
@@ -3072,10 +3072,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/sindri-php/issues",
-                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.31"
+                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.32"
             },
-            "time": "2026-12-18T18:08:57+00:00",
-            "published-time": "2026-12-18T18:09:12+00:00"
+            "time": "2026-12-19T17:34:29+00:00",
+            "published-time": "2026-12-19T17:34:37+00:00"
         }
     ],
     "aliases": [],
