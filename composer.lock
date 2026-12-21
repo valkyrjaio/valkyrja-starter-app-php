@@ -381,16 +381,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.25.2",
+            "version": "v26.25.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/1a30f5c5ab053942cb8af3430531ba9664e0085f",
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f",
                 "shasum": ""
             },
             "require": {
@@ -416,7 +416,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.32.0",
+                "twig/twig": "<3.32.1",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -434,7 +434,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.32.0",
+                "twig/twig": "^3.32.1",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -459,7 +459,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.1).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "type": "project",
@@ -486,10 +486,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.2"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.3"
             },
-            "time": "2026-12-20T17:12:57+00:00",
-            "published-time": "2026-12-20T17:13:06+00:00"
+            "time": "2026-12-21T21:05:31+00:00",
+            "published-time": "2026-12-21T21:06:57+00:00"
         }
     ],
     "packages-dev": [
@@ -3027,22 +3027,22 @@
         },
         {
             "name": "valkyrja/sindri",
-            "version": "v26.10.33",
+            "version": "v26.10.34",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/sindri-php.git",
-                "reference": "f335b9ae0d3f953994a6880595cac4eee9430272"
+                "reference": "6e5f1f84e8df80ad52ebffd5d84bb8363936545c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/f335b9ae0d3f953994a6880595cac4eee9430272",
-                "reference": "f335b9ae0d3f953994a6880595cac4eee9430272",
+                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/6e5f1f84e8df80ad52ebffd5d84bb8363936545c",
+                "reference": "6e5f1f84e8df80ad52ebffd5d84bb8363936545c",
                 "shasum": ""
             },
             "require": {
                 "nikic/php-parser": "^5.10.0",
                 "php": ">=8.4.27",
-                "valkyrja/valkyrja": "^26.25.2"
+                "valkyrja/valkyrja": "^26.25.3"
             },
             "bin": [
                 "bin/sindri"
@@ -3072,10 +3072,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/sindri-php/issues",
-                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.33"
+                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.34"
             },
-            "time": "2026-12-20T17:42:00+00:00",
-            "published-time": "2026-12-20T17:42:09+00:00"
+            "time": "2026-12-21T21:33:37+00:00",
+            "published-time": "2026-12-21T21:34:26+00:00"
         }
     ],
     "aliases": [],
