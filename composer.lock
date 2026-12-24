@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "25837e8287f0ab1df6da6686d94f7561",
+    "content-hash": "b9927a544a84e6fd40605a534c8b9592",
     "packages": [
         {
             "name": "monolog/monolog",
@@ -381,16 +381,16 @@
         },
         {
             "name": "valkyrja/valkyrja",
-            "version": "v26.25.4",
+            "version": "v26.25.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "eb3c172f0cb0236b3bee1eb75c88427c4a591ba9"
+                "reference": "124c509fd18495323a6fa0856e2722d11f57d200"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/eb3c172f0cb0236b3bee1eb75c88427c4a591ba9",
-                "reference": "eb3c172f0cb0236b3bee1eb75c88427c4a591ba9",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/124c509fd18495323a6fa0856e2722d11f57d200",
+                "reference": "124c509fd18495323a6fa0856e2722d11f57d200",
                 "shasum": ""
             },
             "require": {
@@ -486,10 +486,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
-                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.4"
+                "source": "https://github.com/valkyrjaio/valkyrja-php/tree/v26.25.5"
             },
-            "time": "2026-12-22T19:08:52+00:00",
-            "published-time": "2026-12-22T19:09:03+00:00"
+            "time": "2026-12-23T18:59:35+00:00",
+            "published-time": "2026-12-23T18:59:45+00:00"
         }
     ],
     "packages-dev": [
@@ -1052,16 +1052,16 @@
         },
         {
             "name": "roadrunner/roadrunner",
-            "version": "v3.5.0",
+            "version": "v3.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roadrunner-server/roadrunner.git",
-                "reference": "97d9ef2d66ad6367116fabdfd9789d781c7f5fa7"
+                "reference": "f98d2a4d4174ab90076cca8179f6ca85ebe845af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roadrunner-server/roadrunner/zipball/97d9ef2d66ad6367116fabdfd9789d781c7f5fa7",
-                "reference": "97d9ef2d66ad6367116fabdfd9789d781c7f5fa7",
+                "url": "https://api.github.com/repos/roadrunner-server/roadrunner/zipball/f98d2a4d4174ab90076cca8179f6ca85ebe845af",
+                "reference": "f98d2a4d4174ab90076cca8179f6ca85ebe845af",
                 "shasum": ""
             },
             "type": "metapackage",
@@ -1089,7 +1089,7 @@
                 "chat": "https://discord.gg/V6EK4he",
                 "docs": "https://docs.roadrunner.dev/",
                 "issues": "https://github.com/roadrunner-server/roadrunner/issues",
-                "source": "https://github.com/roadrunner-server/roadrunner/tree/v3.5.0"
+                "source": "https://github.com/roadrunner-server/roadrunner/tree/v3.5.1"
             },
             "funding": [
                 {
@@ -1097,8 +1097,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-15T16:40:28+00:00",
-            "published-time": "2026-12-15T16:40:51+00:00"
+            "time": "2026-12-23T13:23:33+00:00",
+            "published-time": "2026-12-23T13:23:54+00:00"
         },
         {
             "name": "roadrunner/worker",
@@ -3027,22 +3027,22 @@
         },
         {
             "name": "valkyrja/sindri",
-            "version": "v26.10.35",
+            "version": "v26.10.36",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/sindri-php.git",
-                "reference": "ac289cac9390db9583e424c14447d012354743b3"
+                "reference": "c93b049c74161765dae6bff0bc5956de0f73ad02"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/ac289cac9390db9583e424c14447d012354743b3",
-                "reference": "ac289cac9390db9583e424c14447d012354743b3",
+                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/c93b049c74161765dae6bff0bc5956de0f73ad02",
+                "reference": "c93b049c74161765dae6bff0bc5956de0f73ad02",
                 "shasum": ""
             },
             "require": {
                 "nikic/php-parser": "^5.10.0",
                 "php": ">=8.4.27",
-                "valkyrja/valkyrja": "^26.25.4"
+                "valkyrja/valkyrja": "^26.25.5"
             },
             "bin": [
                 "bin/sindri"
@@ -3072,10 +3072,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/sindri-php/issues",
-                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.35"
+                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.36"
             },
-            "time": "2026-12-22T19:54:57+00:00",
-            "published-time": "2026-12-22T19:55:06+00:00"
+            "time": "2026-12-23T19:33:53+00:00",
+            "published-time": "2026-12-23T19:34:03+00:00"
         }
     ],
     "aliases": [],
