@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c1be9ef6d05ecd0009528810eb3ff2e0",
+    "content-hash": "d9e14ea13f1e55ba7ef4adbb490ac9fc",
     "packages": [
         {
             "name": "monolog/monolog",
@@ -3028,16 +3028,16 @@
         },
         {
             "name": "valkyrja/sindri",
-            "version": "v26.10.40",
+            "version": "v26.10.41",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/sindri-php.git",
-                "reference": "cefe68a8a9426d9e69efa6a618b769a04aa3312f"
+                "reference": "1e1d030ed498c1747edcabfe0b0a310bd0f9b113"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/cefe68a8a9426d9e69efa6a618b769a04aa3312f",
-                "reference": "cefe68a8a9426d9e69efa6a618b769a04aa3312f",
+                "url": "https://api.github.com/repos/valkyrjaio/sindri-php/zipball/1e1d030ed498c1747edcabfe0b0a310bd0f9b113",
+                "reference": "1e1d030ed498c1747edcabfe0b0a310bd0f9b113",
                 "shasum": ""
             },
             "require": {
@@ -3073,10 +3073,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/sindri-php/issues",
-                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.40"
+                "source": "https://github.com/valkyrjaio/sindri-php/tree/v26.10.41"
             },
-            "time": "2026-12-27T18:26:45+00:00",
-            "published-time": "2026-12-27T18:26:54+00:00"
+            "time": "2026-12-28T23:15:12+00:00",
+            "published-time": "2026-12-28T23:15:22+00:00"
         }
     ],
     "aliases": [],
