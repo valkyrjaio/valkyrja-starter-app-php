@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/application/compare/v26.8.17...26.x)
+## [Unreleased](https://github.com/valkyrjaio/application/compare/v26.8.18...26.x)
+
+## [v26.8.18](https://github.com/valkyrjaio/application/compare/v26.8.17...v26.8.18) - 2026-12-28
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-php/pull/488
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/valkyrja-starter-app-php/pull/490
 
 ## [v26.8.17](https://github.com/valkyrjaio/application/compare/v26.8.16...v26.8.17) - 2026-12-27
 
