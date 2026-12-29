@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d9e14ea13f1e55ba7ef4adbb490ac9fc",
+    "content-hash": "7a098ae06d97a061aebf01eefe728ff0",
     "packages": [
         {
             "name": "monolog/monolog",
