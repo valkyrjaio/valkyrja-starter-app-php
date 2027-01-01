@@ -71,7 +71,7 @@ final class GreeterController
      */
     private static function firstMessage(ServiceCallContract $call): string|null
     {
-        /** @psalm-suppress MixedAssignment Message payloads are deliberately agnostic */
+        /** @var scalar|object|array<array-key, mixed>|resource|null $message */
         foreach ($call->getMessages() as $message) {
             return is_string($message)
                 ? $message
