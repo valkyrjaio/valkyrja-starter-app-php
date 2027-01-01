@@ -103,8 +103,8 @@ modify, or replace.
 php -S localhost:8080 -t app/public
 ```
 
-Navigate to `http://localhost:8080` to see the home page. Run
-`php app/bin/cli http:list` to list the example routes.
+Navigate to `http://localhost:8080` to see the home page. To list the example
+routes, run `php app/bin/cli http:list`, a command that the framework provides.
 
 **CLI:**
 
