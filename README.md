@@ -31,8 +31,8 @@ What's in the Box
   both web requests and command-line invocations out of the box
 - **Example controllers and commands** — working code showing typical routing,
   request handling, and command dispatch patterns
-- **Configuration scaffolding** — `Config/` and `Data/` layers with example
-  files and environment-driven overrides
+- **Configuration scaffolding** — a `Config` class and a `Data/` directory for
+  each protocol, with example files
 - **Testing setup** — PHPUnit configured with example tests and the same
   structure used across Valkyrja's own components
 - **Full CI pipeline** — PHPStan, Psalm, PHPCodeSniffer, PHP CS Fixer,
@@ -47,7 +47,12 @@ Installation
 
 This repository is a GitHub template. Click the **Use this template** button
 at the top of the repo to create a new repository in your own account,
-pre-populated with the starter code.
+pre-populated with the starter code. Clone the new repository, then install the
+dependencies in it:
+
+```
+composer install
+```
 
 ### Via Composer
 
@@ -79,8 +84,10 @@ app/
 │       ├── Grpc/      # gRPC services, providers, and configuration
 │       ├── Http/      # HTTP controllers, providers, and configuration
 │       └── Queue/     # queue jobs, providers, and configuration
-├── bootstrap/         # application entry points (HTTP and CLI)
-├── config/            # environment and runtime configuration
+├── bin/               # entry points for the command line and the workers
+├── public/            # entry points for the web server
+├── resources/         # view templates and assets
+├── storage/           # logs and generated files
 └── tests/             # your test suite
 ```
 
@@ -93,15 +100,16 @@ modify, or replace.
 **HTTP (built-in PHP server):**
 
 ```
-php -S localhost:8080 -t bootstrap/http
+php -S localhost:8080 -t app/public
 ```
 
-Navigate to `http://localhost:8080` to see the example routes.
+Navigate to `http://localhost:8080` to see the home page. To list the example
+routes, run `php app/bin/cli http:list`, a command that the framework provides.
 
 **CLI:**
 
 ```
-php bootstrap/cli/valkyrja
+php app/bin/cli
 ```
 
 Run with no arguments to see the list of available commands.
@@ -178,6 +186,14 @@ For the full CLI API, see the
 
 ### Running Tests
 
+Each tool has its own dependencies. Install those of PHPUnit one time:
+
+```
+composer install --working-dir=.github/ci/phpunit
+```
+
+Then run the tests:
+
 ```
 composer phpunit
 ```
@@ -191,7 +207,12 @@ composer phpunit-coverage
 ### Running CI Checks Locally
 
 The starter ships with the same CI pipeline as the Valkyrja framework. Run
-any check via its composer script:
+any check via its composer script. Install the dependencies of a tool one time
+before you run it, for example those of PHPStan:
+
+```
+composer install --working-dir=.github/ci/phpstan
+```
 
 ```
 composer phpstan
@@ -210,13 +231,14 @@ supports several persistent-worker runtimes for significantly better
 performance than traditional PHP-FPM:
 
 - [**OpenSwoole**][openswoole url] — persistent worker via the OpenSwoole
-  extension
+  extension, in `app/bin/openswoole`
 - [**FrankenPHP**][frankenphp url] — persistent worker via the FrankenPHP
-  embedded runtime
+  embedded runtime, in `app/bin/franken-worker.php`
 - [**RoadRunner**][roadrunner url] — persistent worker via the Go-based
-  RoadRunner manager
+  RoadRunner manager, in `app/bin/roadrunner-worker.php`
 
-See each integration's README for setup instructions specific to that runtime.
+See the [application documentation][application docs url] for the setup of each
+runtime.
 For containerized deployment, [`valkyrja-docker-php`][docker url] provides
 ready-made Docker configurations.
 
@@ -225,7 +247,7 @@ Documentation
 
 Full Valkyrja documentation lives in the [framework repository][docs url] and is
 baked into the source tree so you can browse it offline. Read the Valkyrja
-documentation online at [docs.valkyrja.io][docs site url].
+documentation online at [valkyrja.io/docs][docs site url].
 
 For starter-specific questions, open an issue on this repository. For
 framework questions, open an issue on the
@@ -248,11 +270,12 @@ under the [MIT license][MIT license url]. See [`LICENSE.md`](./LICENSE.md).
 [Valkyrja url]: https://valkyrja.io
 [framework url]: https://github.com/valkyrjaio/valkyrja-php
 [docker url]: https://github.com/valkyrjaio/valkyrja-docker-php
-[openswoole url]: https://github.com/valkyrjaio/valkyrja-openswoole-php
-[frankenphp url]: https://github.com/valkyrjaio/valkyrja-frankenphp-php
-[roadrunner url]: https://github.com/valkyrjaio/valkyrja-roadrunner-php
+[openswoole url]: https://openswoole.com
+[frankenphp url]: https://frankenphp.dev
+[roadrunner url]: https://roadrunner.dev
 [docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/README.md
-[docs site url]: https://docs.valkyrja.io
+[docs site url]: https://valkyrja.io/docs/
+[application docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Application/README.md
 [http docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Http/README.md
 [cli docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Cli/README.md
 [container docs url]: https://github.com/valkyrjaio/valkyrja-php/tree/26.x/src/Valkyrja/Container/README.md
