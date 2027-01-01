@@ -47,7 +47,12 @@ Installation
 
 This repository is a GitHub template. Click the **Use this template** button
 at the top of the repo to create a new repository in your own account,
-pre-populated with the starter code.
+pre-populated with the starter code. Clone the new repository, then install the
+dependencies in it:
+
+```
+composer install
+```
 
 ### Via Composer
 
@@ -98,7 +103,8 @@ modify, or replace.
 php -S localhost:8080 -t app/public
 ```
 
-Navigate to `http://localhost:8080` to see the example routes.
+Navigate to `http://localhost:8080` to see the home page. Run
+`php app/bin/cli http:list` to list the example routes.
 
 **CLI:**
 
